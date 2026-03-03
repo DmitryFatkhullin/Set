@@ -1,0 +1,6 @@
+dist
+coverage
+docs
+webpack.config.js
+webpack.config.*.js
+*.config.js
